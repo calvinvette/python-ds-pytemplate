@@ -1,0 +1,18 @@
+pre-commit:
+  parallel: true
+  commands:
+    ensure_nbstripout:
+      run: ./scripts/setup-git-filters.sh
+    ruff:
+      glob: "*.{py,pyi}"
+      run: ruff check --fix .
+    ruff_format:
+      glob: "*.{py,pyi}"
+      run: ruff format .
+    pytest_unit:
+      run: pytest
+
+pre-push:
+  commands:
+    pytest:
+      run: pytest
