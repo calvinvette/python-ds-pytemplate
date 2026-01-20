@@ -1,0 +1,35 @@
+{
+    "// DevContainer Runtime Configuration": "Configure container runtime for local development",
+    "// Podman Desktop on Windows 11 + WSL2": "Uses podman via WSL2 socket",
+    "dev.containers.dockerPath": "podman",
+    "dev.containers.dockerComposePath": "podman-compose",
+    "dev.containers.executeInWSL": true,
+    "// Socket configuration for WSL2": "Adjust if using custom WSL distro or socket path",
+    "dev.containers.dockerSocketFromHost": "unix:///run/user/1000/podman/podman.sock",
+    "// Coder.com compatibility": "Native devcontainer support, no special config needed",
+    "// coderspaces.containerRuntime": "Uses system's container runtime automatically",
+    "// Python configuration": "Consistent with devcontainer settings",
+    "python.defaultInterpreterPath": "/workspace/.venv/bin/python",
+    "python.testing.pytestEnabled": true,
+    "python.testing.pytestArgs": [
+        "-q"
+    ],
+    "python.testing.unittestEnabled": false,
+    "python.analysis.typeCheckingMode": "basic",
+    "python.linting.enabled": true,
+    "python.linting.pylintEnabled": false,
+    "// Ruff configuration": "Fast Python linter/formatter",
+    "[python]": {
+        "editor.defaultFormatter": "charliermarsh.ruff",
+        "editor.formatOnSave": true
+    },
+    "// TOML support": "For pyproject.toml editing",
+    "[toml]": {
+        "editor.defaultFormatter": "tamasfe.even-better-toml"
+    },
+    "// General editor settings": "",
+    "editor.formatOnSave": true,
+    "editor.trimAutoWhitespace": true,
+    "files.trimTrailingWhitespace": true,
+    "files.insertFinalNewline": true
+}

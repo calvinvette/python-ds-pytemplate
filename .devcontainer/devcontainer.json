@@ -4,6 +4,7 @@
     "dockerfile": "Dockerfile"
   },
   "features": {},
+  "remoteUser": "vscode",
   "customizations": {
     "vscode": {
       "extensions": [
@@ -15,17 +16,29 @@
       "settings": {
         "python.defaultInterpreterPath": "/workspace/.venv/bin/python",
         "python.testing.pytestEnabled": true,
-        "python.testing.pytestArgs": ["-q"],
+        "python.testing.pytestArgs": [
+          "-q"
+        ],
         "python.testing.unittestEnabled": false,
         "python.analysis.typeCheckingMode": "basic",
         "editor.formatOnSave": true
       }
+    },
+    "coderspaces": {
+      "extensions": [
+        "ms-python.python",
+        "ms-python.vscode-pylance",
+        "charliermarsh.ruff",
+        "tamasfe.even-better-toml"
+      ]
     }
   },
   "postCreateCommand": "uv sync && lefthook install",
-  "remoteUser": "vscode",
   "workspaceFolder": "/workspace",
   "mounts": [
     "source=${localWorkspaceFolder},target=/workspace,type=bind,consistency=cached"
-  ]
+  ],
+  "containerUser": "vscode",
+  "forwardPorts": [],
+  "portsAttributes": {}
 }

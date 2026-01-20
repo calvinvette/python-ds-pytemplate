@@ -1,0 +1,10 @@
+README.md
+pyproject.toml
+src/python_ds/__init__.py
+src/python_ds/hello.py
+src/python_ds_template.egg-info/PKG-INFO
+src/python_ds_template.egg-info/SOURCES.txt
+src/python_ds_template.egg-info/dependency_links.txt
+src/python_ds_template.egg-info/requires.txt
+src/python_ds_template.egg-info/top_level.txt
+tests/test_hello.py

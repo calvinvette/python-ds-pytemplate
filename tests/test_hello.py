@@ -1,4 +1,4 @@
-from vision_ds.hello import hello
+from python_ds.hello import hello
 
 
 def test_hello_default():
