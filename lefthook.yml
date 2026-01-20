@@ -2,17 +2,17 @@ pre-commit:
   parallel: true
   commands:
     ensure_nbstripout:
-      run: ./scripts/setup-git-filters.sh
+      run: bash scripts/setup-git-filters.sh
     ruff:
       glob: "*.{py,pyi}"
-      run: ruff check --fix .
+      run: /usr/local/bin/uv run ruff check --fix .
     ruff_format:
       glob: "*.{py,pyi}"
-      run: ruff format .
+      run: /usr/local/bin/uv run ruff format .
     pytest_unit:
-      run: pytest
+      run: /usr/local/bin/uv run pytest
 
 pre-push:
   commands:
     pytest:
-      run: pytest
+      run: /usr/local/bin/uv run pytest
