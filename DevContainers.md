@@ -6,7 +6,7 @@ By encapsulating the development environment in a container, Dev Containers:
 
 - Eliminate “works on my machine” discrepancies  
 - Reduce onboarding and setup time  
-- Improve parity between developer, CI/CD, and production-adjacent environments  
+- Improve parity between developer, CI/CD, Agents, and production-adjacent environments  
 - Provide strong isolation between projects  
 
 This project supports **two Dev Container consumption models** that share the same underlying configuration but differ in how and where the environment is accessed:

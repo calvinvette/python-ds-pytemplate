@@ -27,7 +27,11 @@
     "[toml]": {
         "editor.defaultFormatter": "tamasfe.even-better-toml"
     },
+    "// Enterprise Github": "Settings to commit/pull from the corporate Github instead of regular Github",
+    "git.autofetch": true,
+    "github-actions.use-enterprise": true,
     "// General editor settings": "",
+    "redhat.telemetry.enabled": false,
     "editor.formatOnSave": true,
     "editor.trimAutoWhitespace": true,
     "files.trimTrailingWhitespace": true,

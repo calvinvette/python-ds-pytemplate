@@ -3,7 +3,8 @@
   "build": {
     "dockerfile": "Dockerfile"
   },
-  "features": {},
+  "features": {
+  },
   "remoteUser": "vscode",
   "customizations": {
     "vscode": {
@@ -33,7 +34,7 @@
       ]
     }
   },
-  "postCreateCommand": "uv sync && lefthook install",
+  "postCreateCommand": "sudo chown -R $(id -u):$(id -g) /workspace && uv sync && lefthook install",
   "workspaceFolder": "/workspace",
   "mounts": [
     "source=${localWorkspaceFolder},target=/workspace,type=bind,consistency=cached"
